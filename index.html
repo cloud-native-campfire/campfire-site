@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Cloud Native Campfire</title>
-<meta name="claude:search" content="Landing page for Cloud Native Campfire, tagline Where Innovators Gather. One full screen: the campfire logo glows under a dark starry sky with pine trees, rising sparks and a marshmallow roasting on a stick. One button, Grab a log, opens the community's LinkedIn page.">
+<meta name="claude:search" content="Landing page for Cloud Native Campfire, tagline Where Innovators Gather. One full screen: the campfire logo glows under a dark starry sky with pine trees, rising sparks and a marshmallow roasting on a stick. One button, Grab a log, opens the community's LinkedIn page. A slim footer credits the author.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Where Innovators Gather™">
 <meta name="theme-color" content="#24140F">
@@ -23,8 +23,8 @@
 @font-face{font-family:Montserrat;font-weight:700;font-display:swap;src:url(assets/montserrat-700.woff2) format("woff2")}
 :root{color-scheme:dark;--night:#24140F;--cream:#FFF6E6;--orange:#FF7A1F;--tan:#E3B49A}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--night);color:var(--cream);font:500 18px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
-main{position:relative;min-height:100vh;min-height:100svh;display:grid;justify-items:center;align-content:center;gap:clamp(20px,3.5vh,36px);padding:32px 20px clamp(150px,25vh,270px);overflow:hidden;isolation:isolate;text-align:center}
+body{margin:0;background:var(--night);color:var(--cream);font:500 18px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip;min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+main{position:relative;flex:1;display:grid;justify-items:center;align-content:center;gap:clamp(20px,3.5vh,36px);padding:32px 20px clamp(130px,20vh,240px);overflow:hidden;isolation:isolate;text-align:center}
 #sky{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
 .pines{position:absolute;left:0;bottom:0;width:100%;height:clamp(130px,25vh,270px);z-index:-1;display:block;overflow:visible}
 h1{margin:0;width:min(100%,960px,150vh)}
@@ -34,12 +34,15 @@ h1 svg{display:block;width:100%;height:auto;overflow:visible}
 .marsh{animation:sway 5s ease-in-out infinite alternate}
 @keyframes flick{0%{transform:scale(1,1)}35%{transform:scale(.97,1.05) skewX(1.5deg)}70%{transform:scale(1.03,.97) skewX(-1.5deg)}100%{transform:scale(.98,1.03) skewX(.8deg)}}
 @keyframes sway{from{transform:rotate(-.7deg)}to{transform:rotate(.7deg)}}
-p{margin:0;font-size:clamp(21px,3vw,34px);font-weight:700;line-height:1.25;color:#F6CF9E;text-wrap:balance}
-a{font:700 18px/1 Montserrat,system-ui,sans-serif;min-height:54px;padding:0 32px;border-radius:27px;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
-a{background:var(--orange);color:var(--night);border:2px solid var(--orange)}
+main p{margin:0;font-size:clamp(21px,3vw,34px);font-weight:700;line-height:1.25;color:#F6CF9E;text-wrap:balance}
+nav a{font:700 18px/1 Montserrat,system-ui,sans-serif;min-height:54px;padding:0 32px;border-radius:27px;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
+nav a{background:var(--orange);color:var(--night);border:2px solid var(--orange)}
 nav{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
-.quiet{background:var(--night);color:var(--cream);border-color:var(--tan)}
-a:hover{background:#FFB23E;border-color:#FFB23E;color:var(--night)}
+nav a:hover{background:#FFB23E;border-color:#FFB23E;color:var(--night)}
+footer{border-top:1px solid #4A2F24;background:#0F0705;padding:28px 20px;text-align:center;font-size:16px;line-height:1.5;color:#E8D5C4}
+footer p{margin:0}
+footer a{color:#FF9A4D;text-underline-offset:4px;text-decoration-thickness:1px}
+footer a:hover{color:#FFB23E}
 :focus-visible{outline:3px solid #FFB23E;outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -54,6 +57,9 @@ a:hover{background:#FFB23E;border-color:#FFB23E;color:var(--night)}
 <a href="https://www.linkedin.com/company/cloud-native-campfire" aria-label="Grab a log: follow us on LinkedIn">Grab a log</a>
 </nav>
 </main>
+<footer>
+<p>By <a href="https://www.linkedin.com/in/ryanetten">Ryan Etten</a></p>
+</footer>
 
 <script>
 {
